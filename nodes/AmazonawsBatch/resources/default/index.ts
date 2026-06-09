@@ -326,7 +326,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "jobId",
 			"type": "string",
 			"default": "",
@@ -2066,7 +2066,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Array Job Id",
+			"displayName": "Array Job ID",
 			"name": "arrayJobId",
 			"type": "string",
 			"default": "",
@@ -2091,7 +2091,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Multi Node Job Id",
+			"displayName": "Multi Node Job ID",
 			"name": "multiNodeJobId",
 			"type": "string",
 			"default": "",
@@ -3363,7 +3363,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "jobId",
 			"type": "string",
 			"default": "",

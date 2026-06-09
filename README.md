@@ -53,9 +53,35 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Post cancel job, Post create compute environment, Post create job queue, Post create scheduling policy, Post delete compute environment, Post delete job queue, Post delete scheduling policy, Post deregister job definition, Post describe compute environments, Post describe job definitions, Post describe job queues, Post describe jobs, Post describe scheduling policies, Post list jobs, Post list scheduling policies, Get list tags for resource, Post tag resource, Post register job definition, Post submit job, Post terminate job, Delete untag resource, Post update compute environment, Post update job queue, Post update scheduling policy |
+<details>
+<summary><b>Default</b> (24 operations)</summary>
+
+- Post Cancel Job
+- Post Create Compute Environment
+- Post Create Job Queue
+- Post Create Scheduling Policy
+- Post Delete Compute Environment
+- Post Delete Job Queue
+- Post Delete Scheduling Policy
+- Post Deregister Job Definition
+- Post Describe Compute Environments
+- Post Describe Job Definitions
+- Post Describe Job Queues
+- Post Describe Jobs
+- Post Describe Scheduling Policies
+- Post List Jobs
+- Post List Scheduling Policies
+- Get List Tags For Resource
+- Post Tag Resource
+- Post Register Job Definition
+- Post Submit Job
+- Post Terminate Job
+- Delete Untag Resource
+- Post Update Compute Environment
+- Post Update Job Queue
+- Post Update Scheduling Policy
+
+</details>
 
 ---
 

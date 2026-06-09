@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class AmazonawsBatch implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'amazonaws-batch',
+		displayName: 'Amazonaws Batch',
 		name: 'N8nDevAmazonawsBatch',
 		icon: { light: 'file:./amazonaws-batch.png', dark: 'file:./amazonaws-batch.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'Batch Using Batch, you can run batch computing workloads on the Amazon Web Services Cloud. Batch computing is a common means for developers, scientists, and engineers to acc..',
-		defaults: { name: 'amazonaws-batch' },
+		description: 'AWS Batch runs batch computing workloads on AWS Cloud.',
+		defaults: { name: 'Amazonaws Batch' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

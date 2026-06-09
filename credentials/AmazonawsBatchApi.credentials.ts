@@ -8,7 +8,7 @@ import type {
 export class AmazonawsBatchApi implements ICredentialType {
 	name = 'N8nDevAmazonawsBatchApi';
 
-	displayName = 'amazonaws-batch API';
+	displayName = 'Amazonaws Batch API';
 
 	icon: Icon = { light: 'file:../nodes/AmazonawsBatch/amazonaws-batch.png', dark: 'file:../nodes/AmazonawsBatch/amazonaws-batch.dark.png' };
 
@@ -22,7 +22,7 @@ export class AmazonawsBatchApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'http://batch.us-east-1.amazonaws.com',
-			description: 'The base URL of your amazonaws-batch API server',
+			description: 'The base URL of your Amazonaws Batch API server',
 		},
 		{
 			displayName: 'API Key',
